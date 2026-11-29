@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T06:22:39Z",
+ "generated": "2026-11-29T06:16:05Z",
  "latest": {
   "pravo-dagestan|russia/dagestan/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1091,
     "source_in_scope": 1091
    },
-   "check_id": "ru-pravo-dagestan-20261128T052841Z",
+   "check_id": "ru-pravo-dagestan-20261129T052129Z",
    "commits": null,
    "corpus": "russia/dagestan/acts",
    "error": null,
-   "finished": "2026-11-28T05:29:13Z",
+   "finished": "2026-11-29T05:21:59Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region05: 1091 law-type documents listed (every page read); 1091 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1091 law-type documents in block region05; newest published 2026-11-12",
    "source": "pravo-dagestan",
-   "started": "2026-11-28T05:28:41Z",
+   "started": "2026-11-29T05:21:29Z",
    "unexplained": 0,
    "update": {
     "parts": []
