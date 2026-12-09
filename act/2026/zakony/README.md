@@ -1,6 +1,6 @@
 # Republic of Dagestan: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 10 versions, from 2026-02-12 (latest in force: 2026-11-12) · <http://publication.pravo.gov.ru/documents/block/region05>
+Законы 2026 · 11 versions, from 2026-02-12 (latest in force: 2026-12-08) · <http://publication.pravo.gov.ru/documents/block/region05>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -71,5 +71,6 @@
 | Закон № 74 | [74.md](74.md) | 1 | 2026-11-10 |
 | Закон № 75 | [75.md](75.md) | 1 | 2026-11-12 |
 | Закон № 76 | [76.md](76.md) | 1 | 2026-11-10 |
+| Закон № 79 | [79.md](79.md) | 1 | 2026-12-08 |
 | Закон № 8 | [8.md](8.md) | 0 |  |
 | Закон № 9 | [9.md](9.md) | 0 |  |
