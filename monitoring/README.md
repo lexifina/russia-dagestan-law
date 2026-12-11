@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Dagestan only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:11 UTC, Republic of Dagestan: Official Internet Portal of Legal Information (region05): 9 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:04 UTC, Republic of Dagestan: Official Internet Portal of Legal Information (region05): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Republic of Dagestan: Official Internet Portal of Legal Information (region05)](http://publication.pravo.gov.ru/documents/block/region05) | `zakony-<year>/` | daily | 2026-12-10 00:11 UTC | no change | watched |
+| [Republic of Dagestan: Official Internet Portal of Legal Information (region05)](http://publication.pravo.gov.ru/documents/block/region05) | `zakony-<year>/` | daily | 2026-12-10 00:11 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:04](checks/2026-12.md#ru-pravo-dagestan-20261211t150427z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:04](checks/2026-12.md#ru-pravo-dagestan-20261211t140429z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:04](checks/2026-12.md#ru-pravo-dagestan-20261211t130445z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:04](checks/2026-12.md#ru-pravo-dagestan-20261211t120438z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:19](checks/2026-12.md#ru-pravo-dagestan-20261211t111925z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:04](checks/2026-12.md#ru-pravo-dagestan-20261211t100432z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:04](checks/2026-12.md#ru-pravo-dagestan-20261211t090434z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:12](checks/2026-12.md#ru-pravo-dagestan-20261211t051202z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:10](checks/2026-12.md#ru-pravo-dagestan-20261210t001043z) | pravo-dagestan | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 15:18](checks/2026-12.md#ru-pravo-dagestan-20261209t151850z) | pravo-dagestan | 9 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-dagestan-law/compare/787395a91d13...e2999c2f2036) |
 | [2026-12-08 05:28](checks/2026-12.md#ru-pravo-dagestan-20261208t052809z) | pravo-dagestan | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
