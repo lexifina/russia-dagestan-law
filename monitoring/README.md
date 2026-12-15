@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Dagestan only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-14 15:04 UTC, Republic of Dagestan: Official Internet Portal of Legal Information (region05): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-15 15:04 UTC, Republic of Dagestan: Official Internet Portal of Legal Information (region05): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-15 15:04](checks/2026-12.md#ru-pravo-dagestan-20261215t150427z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 14:04](checks/2026-12.md#ru-pravo-dagestan-20261215t140430z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 13:04](checks/2026-12.md#ru-pravo-dagestan-20261215t130429z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 12:04](checks/2026-12.md#ru-pravo-dagestan-20261215t120430z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 11:04](checks/2026-12.md#ru-pravo-dagestan-20261215t110430z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 10:04](checks/2026-12.md#ru-pravo-dagestan-20261215t100427z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 09:04](checks/2026-12.md#ru-pravo-dagestan-20261215t090426z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 05:12](checks/2026-12.md#ru-pravo-dagestan-20261215t051204z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 15:04](checks/2026-12.md#ru-pravo-dagestan-20261214t150444z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 14:05](checks/2026-12.md#ru-pravo-dagestan-20261214t140502z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 13:04](checks/2026-12.md#ru-pravo-dagestan-20261214t130448z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
