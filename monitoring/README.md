@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Dagestan only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:04 UTC, Republic of Dagestan: Official Internet Portal of Legal Information (region05): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:09 UTC, Republic of Dagestan: Official Internet Portal of Legal Information (region05): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:09](checks/2026-12.md#ru-pravo-dagestan-20261226t210936z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:04](checks/2026-12.md#ru-pravo-dagestan-20261223t080432z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:10](checks/2026-12.md#ru-pravo-dagestan-20261223t051038z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:04](checks/2026-12.md#ru-pravo-dagestan-20261222t150433z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:04](checks/2026-12.md#ru-pravo-dagestan-20261222t140440z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:04](checks/2026-12.md#ru-pravo-dagestan-20261222t130430z) | pravo-dagestan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:21](checks/2026-11.md#ru-pravo-dagestan-20261129t052129z) | pravo-dagestan | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:28](checks/2026-11.md#ru-pravo-dagestan-20261128t052841z) | pravo-dagestan | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:19](checks/2026-11.md#ru-pravo-dagestan-20261127t051945z) | pravo-dagestan | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:23](checks/2026-11.md#ru-pravo-dagestan-20261126t052342z) | pravo-dagestan | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 05:23](checks/2026-11.md#ru-pravo-dagestan-20261125t052303z) | pravo-dagestan | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 13:28](checks/2026-11.md#ru-pravo-dagestan-20261124t132800z) | pravo-dagestan | 11 | 5 | 0 | 0 | 0 (0) | changes found | [3](https://github.com/lexifina/russia-dagestan-law/compare/77ee88c8fef1...95fe0d26a8a6) |
 
 ## Check it yourself
 
