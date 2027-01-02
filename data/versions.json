@@ -1907,12 +1907,30 @@
     },
     {
      "from": "2026-12-08",
-     "to": null,
-     "status": "as captured",
+     "to": "2026-12-10",
+     "status": "replaced",
      "text_as_of": null,
      "units": 70,
      "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region05",
      "sha256": "b615883bea5791c9042ea7d9dcd10494de23592bcaee7c14341eae0c442e2039"
+    },
+    {
+     "from": "2026-12-11",
+     "to": "2026-12-28",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 75,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region05",
+     "sha256": "174bade39dd5860cfb8696a422ec76049d22baeaa3bd000ae06d7049b1e85444"
+    },
+    {
+     "from": "2026-12-29",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 79,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region05",
+     "sha256": "b6859e1eda1ffedf31db8b67f3514b97993c6882fb5c0f06192b9c0b110a055f"
     }
    ]
   }
